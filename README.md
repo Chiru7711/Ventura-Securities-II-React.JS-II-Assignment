@@ -2,6 +2,12 @@
 
 A modern React application for tracking Initial Public Offerings (IPOs) with real-time market data and performance analytics.
 
+## 🚀 Live Demo
+
+**Production URL**: [https://ipo-listings-react.netlify.app/](https://ipo-listings-react.netlify.app/)
+
+Try the live application to explore IPO listings, market data, and interactive features.
+
 ## Features
 
 - **Home Dashboard**: Overview of active IPOs and market statistics
